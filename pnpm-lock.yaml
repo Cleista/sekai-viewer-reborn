@@ -398,6 +398,9 @@ importers:
       '@platform/sekai-master-api-sdk':
         specifier: workspace:*
         version: link:../../packages/sekai-master-api-sdk
+      '@platform/ui-classic':
+        specifier: workspace:*
+        version: link:../../packages/ui-classic
       '@platform/ui-shell':
         specifier: workspace:*
         version: link:../../packages/ui-shell
